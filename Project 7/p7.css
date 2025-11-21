@@ -1,0 +1,40 @@
+.myflag{
+    background-color: rgb(255, 132, 0);
+    width:70%;
+    height:448px;
+    padding: 20;
+    position: relative;
+    border: 2px solid black;
+   
+}
+.myflag > .class1
+{
+  background-color: white;
+  height: 280px;
+  width: 100%;
+  
+}
+.myflag > .class1 >p  {
+    width:200px;
+    height: 200px;
+    background-color: rgb(40, 22, 174);
+    border-radius: 50%;
+    text-align: center;
+    position: relative;
+    top:35px;
+    left:40%;
+    color: white;
+    padding-bottom: 10px;
+    border:2px solid black;
+    
+}
+.myflag >.class2{
+    background-color: #0ec108;
+   height:94px;
+}
+p{
+    margin: 0;
+    font-size: 4rem;
+    text-align: center;
+  
+}

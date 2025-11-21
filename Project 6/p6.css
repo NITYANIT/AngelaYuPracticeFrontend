@@ -1,0 +1,31 @@
+#flag{
+    width: 900px;
+    height: 600px;
+    background-color: #d62111;
+    position: relative;
+}
+#flag >div{
+    width: 100%;
+    background-color: rgb(0, 9, 130);
+    height: 300px;
+    position: absolute;
+
+}
+#flag >div >div {
+    width:200px;
+    height: 200px;
+    background-color: #fff;
+    border-radius: 50%;
+    position: relative;
+    top: 50px;
+    left: 350px;
+}
+p{
+    margin: 0;
+    font-size: 5rem;
+    text-align: center;
+    color: white;
+}
+#flag > div > div > p{
+    color: black;
+}
